@@ -1,5 +1,7 @@
 <h1>Task 1</h1>
 
+[Worksheet 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1)  [Task 2](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%202)
+
 <p>This solution to task 1 implements a simplified version of C++'s string class. It includes dynamic memory management and a simple interface to view the results. As this task sets the foundations for the rest of the worksheet it will be discussed and demonstrated in greater detail.</p>
 <br/>
 <h3>Step 1 - Class Design</h3>
