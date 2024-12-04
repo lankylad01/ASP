@@ -4,7 +4,7 @@
 <br/>
 <h3>Step 1 - Class Design</h3>
 <p>The class design is fairly straightforward and follows standard c++ conventions, including constructors, assignment opperators, destructors and functions</p>
-![Constructors](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_constructors.png "Constructors")
+![Constructors](images/task1_constructors.png "Constructors")
 <br/>
 ![Assignment Opperators](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_assignment_opperators.png "Constructors")
 ![Destructor](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_destructor.png "Destructor")
