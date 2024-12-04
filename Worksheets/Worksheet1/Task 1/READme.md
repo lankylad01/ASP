@@ -6,6 +6,6 @@
 <p>The class design is fairly straightforward and follows standard c++ conventions, including constructors, assignment opperators, destructors and functions</p>
 ![Constructors](relative/path/to/task1_constructors.png "Constructors")
 <br/>
-![Assignment Opperators](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_assignment_opperators.png "Opperators")
+![Assignment Opperators](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task1_assignment_opperators.png "Opperators")
 ![Destructor](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_destructor.png "Destructor")
 ![Member Functions](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task1_functions.png "Member Functions")
