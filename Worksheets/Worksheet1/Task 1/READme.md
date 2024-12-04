@@ -25,7 +25,9 @@ The functions in this class are relatively simple. A "get" to return the charact
 <br/><br/>
 These are the key aspect of the "my_string" class, which is used for the rest of the worksheet. These aspects will change through other tasks and will be referenced multiple times.
 <br/>
-<h3>Step 2 - Memory Management</h3>
+<h3>Step 2 - Memory Management</h3> 
+The string is managed through dynamic memory using "new" and "delete". "new" has already been seen in the Parameterized constructor above. Delete is included within the private section of the class nested within an if statement in order to only be accessed when necassary from within the class:
+![delete](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task1_delete.png "Delete")
 
 
 
