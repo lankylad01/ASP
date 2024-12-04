@@ -15,7 +15,7 @@ Next the copy constructor needs to be modified to copy the data pointer and incr
 ![Modified copy constructor](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task2_mod_copy_const.png "Modified copy constructor")<br/>
 <h3>Step 4 - Modify assignment operator<h3/>
 The assignment operator needs to be changed in several ways, primarily in making sure that multiple objects share the same memory when viable and that memory freed only when the reference counter reaches 0.<br/>
-![Modified assignment operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task2_mod_operator.png "Modified assignment operator")<br/>
+![Modified assignment operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task2_mod_operator.png "Modified assignment operator")<br/>
 <h3>Step 5 - Modify print method</h3>
 This step alters the print function to display the current reference count.<br/>
 ![Modified print](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task2_mod_print.png "Modified Print")
@@ -23,5 +23,5 @@ This step alters the print function to display the current reference count.<br/>
 Testing is again relatively simple. The same code from task 1 works and gives the result outlined in the worksheet.<br/>
 ![Testing](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task2_testing.png "testing")<br/><br/><br/>
 
-
+Current page - task 2
 [Worksheet 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1) | [Task 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%201) | [Task 3](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%203) | [Task 4](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%204)
