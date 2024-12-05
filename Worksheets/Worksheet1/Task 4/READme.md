@@ -12,4 +12,4 @@ The Constructors are relatively easy here as they function the same as in previo
 There are two further operators needed for proper functionality, deference and access. The deference operator allows access to the object "temp" that is being managed:<br/>
 ![Deference operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_deference.png "Deference operator")<br/>
 The access operator allows pointer style access to "temp" whilst inside "temp_ref":<br/>
-![Access operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task4_access.png "Access operator")<br/>
+![Access operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_access.png "Access operator")<br/>
