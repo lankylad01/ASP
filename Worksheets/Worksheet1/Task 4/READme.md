@@ -13,3 +13,13 @@ There are two further operators needed for proper functionality, deference and a
 ![Deference operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_deference.png "Deference operator")<br/>
 The access operator allows pointer style access to "temp" whilst inside "temp_ref":<br/>
 ![Access operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_access.png "Access operator")<br/>
+<h3>Step 3 - Point class</h3>
+A basic point class "point" is created in "test_point.hpp" for testing and refining the template class:<br/>
+![Point class](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_point_class.png "Point class")<br/>
+The class is very simple and include just enough information for proper testing.
+<h3>Step 4 - Point testing</h3>
+The testing requires a basic execution program to run, this assigns the point class to the template:<br/>
+![Point main](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_point_main.png "Point main")
+The program then runs producing this:<br/>
+![Test Point](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_test_point.png "Test point")<br/>
+This test show taht the reference count of "point" is increment when "p2" is created copying "p1", when "p2" goes out of scope the count drops back down to 1, a clear indication for the behaviour required.
