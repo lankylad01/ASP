@@ -10,4 +10,5 @@ The destructor seen in step 1 is finally getting a purpose, linking to the relea
 The program is altered to include a statement to print when the memory is released for use in testing, as otherwise it is not clear when the release method is called.<br/>
 ![release memory](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task3_test_print.png "release memory")<br/>
 This gives the following when compiled:<br/>
-[test memory]()
+![test memory](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task3_test_release.png)<br/>
+This shows that the program has released the memory.
