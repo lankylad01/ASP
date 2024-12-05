@@ -20,10 +20,25 @@ The class is very simple and include just enough information for proper testing.
 <h3>Step 4 - Point testing</h3>
 The testing requires a basic execution program to run, this assigns the point class to the template:<br/>
 ![Point main](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_point_main.png "Point main")<br/>
+
 When ran this gives the following result:<br/>
 ![Test Point](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_test_point.png "Test point")<br/>
+
 This test show that the reference count of "point" is increment when "p2" is created copying "p1", when "p2" goes out of scope the count drops back down to 1, a clear indication for the behaviour required.
 
 <h2>Stage 2 - Applying to "my_string"</h2>
 Once the "point" class has been used to develop and test the template class, it is necassary to integrate the template with the "my_string" class.<br/>
+
 <h3>Step 1 - modifying "my_string"</h3>
+"my_string" needs to be modified to use the template class, this involves making it considerably simpler that previously needed as much of the functionality is now covered by the "temp_ref" class. The class still needs basic methods included and I've experimented with handling exception errors, something that proved surplus to requirements for the task at hand.<br/>
+![my_string](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_string.png "my_string")<br/>
+<h3>Step 2 - Applying to template/testing</h3>
+The "main" function in "test_my_string" sets a string to be used then applies the template to the "my_string" class, this is quite simple as most of the legwork is already done within the template.
+<br/>
+![main](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_main.png "main")<br/>
+When the program is ran it gives this:<br/>
+![Main test](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_test.png "main test")<br/>
+
+<br/>
+This approach gives both a more robust and more flexible reference count system that can be applied to multiple classes with ease.
+
