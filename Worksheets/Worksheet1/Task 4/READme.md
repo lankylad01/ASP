@@ -1,4 +1,6 @@
 <h1>Task 1</h1>
+[Worksheet 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1) | [Task 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%201) | [Task 2](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%202) | [Task 3](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%203)
+
 Task 1 is easily the largest task as it involves tackling the referencing counting from another angle, using a template rather than building it into the my_string class. This gives a large amount of utility as a more general method can be used for reference handling of any type of object. This task was handled in two key stages, first creating and testing the new template using a more basic "point" class, followed by applying the template class to our "my_string" class to check full functionality.
 <br/>
 <h2>Stage 1 - Template<h2/>
@@ -40,5 +42,6 @@ When the program is ran it gives this:<br/>
 ![Main test](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_test.png "main test")<br/>
 
 <br/>
-This approach gives both a more robust and more flexible reference count system that can be applied to multiple classes with ease.
+This approach gives both a more robust and more flexible reference count system that can be applied to multiple classes with ease.<br/><br/>
 
+[Worksheet 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1) | [Task 1](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%201) | [Task 2](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%202) | [Task 3](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/tree/main/Worksheets/Worksheet1/Task%203)
