@@ -1,0 +1,15 @@
+<h1>Task 1</h1>
+Task 1 is easily the largest task as it involves tackling the referencing counting from another angle, using a template rather than building it into the my_string class. This gives a large amount of utility as a more general method can be used for reference handling of any type of object. This task was handled in two key stages, first creating and testing the new template using a more basic "point" class, followed by applying the template class to our "my_string" class to check full functionality.
+<br/>
+<h2>Stage 1 - Template<h2/>
+Generating a template class with inbuilt reference counting enables easier application of reference counting to a wider array of objects rather that just the "my_string" class.
+<h3>Step 1 - Defining the class<h3/>
+The template class "temp_ref" is designed to manage any object of type "temp" with a reference count that will track the instances of "temp_ref" that share the same object. It includes a pointer to type "temp", the target of the reference counter, and a pointer to a integer variable that tracks how many objects are referencing the "obj".<br/>
+![Template definition](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_definition.png "Template definition")<br/>
+<h3>Step 2 - Constructors and operators<h3/>
+The Constructors are relatively easy here as they function the same as in previous tasks, ensuring that when a "temp_ref" object is counted the reference counter gets incremented. The Assignment operator is similarly easy, with it being a reproduction of the earlier methods.<br/>
+<h3>Step 3 - More operators</h3>
+There are two further operators needed for proper functionality, deference and access. The deference operator allows access to the object "temp" that is being managed:<br/>
+![Deference operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet1/Images/task4_deference.png "Deference operator")<br/>
+The access operator allows pointer style access to "temp" whilst inside "temp_ref":<br/>
+![Access operator](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet1/Images/task4_access.png "Access operator")<br/>
