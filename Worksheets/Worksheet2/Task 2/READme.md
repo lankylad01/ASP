@@ -21,5 +21,5 @@ Task 2 involves developing unit tests for the allocator already created. These u
 ![Test 5](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task2_test5.png)<br/><br/>
 
 <h3>Results</h3>
-![Results](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Worksheets/Worksheet2/images/task2_results.png)<br/>
+![Results](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task2_results.png)<br/>
 
