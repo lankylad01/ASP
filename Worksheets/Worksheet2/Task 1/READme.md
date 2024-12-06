@@ -29,12 +29,27 @@ Code:<br/>
 This gives the results below when ran:<br/>
 ![Integer result](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_result1.png "Integer result")<br/>
 
-<h5> Example 2 - Double allocation</h5>
+<h5>Example 2 - Double allocation</h5>
 Double allocation shows that the allocater can handle multiple data types.<br/>
 Code:<br/>
 ![Double test](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_test2.png "Double test")<br/>
 This gives the results below when ran:<br/>
-![Double result]()<br/>
+![Double result](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_result2.png "Double result")<br/>
+
+<h5>Example 3 - Forced allocation error</h5>
+The allocater should return "nullptr" when failing.<br/>
+Code: <br/>
+![Fail test](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_test3.png "Fail test")<br/>
+This gives the results below when ranL<br/>
+![Fail result](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_result3.png "Fail result")<br/>
+
+<h5>Example 4 - Allocator resets</h5>
+The allocater should reset when deallocation matches the number of successfull allocations.<br/>
+Code:
+![Reset test](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_test4.png "Reset test")<br/>
+The deallocator is called twice, first to deallocate all objects, then to reset itself.
+![Reset result](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/raw/main/Worksheets/Worksheet2/images/task1_result4.png "Reset result")<br/>
+
 
 
 
