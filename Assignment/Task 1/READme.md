@@ -21,5 +21,5 @@ As this task sets up the base for the rest of the assignment, it will be discuss
 <p><strong>Context saving/restoring</strong></p>
 <p>We use get_context and set_context to save and resume the execution point in main. This allows us to demonstrate cooperative multitasking manually.
 
-![get_set_context](https://gitlab.uwe.ac.uk/j2-mcdaid/advanced-systems-programming/-/blob/main/Assignment/Task%201/Images/task1_get_set_context.png "get_set_context)
+![get_set_context](Images/task1_get_set_context.png "get_set_context")
 <br/>
