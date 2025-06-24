@@ -23,3 +23,74 @@ As this task sets up the base for the rest of the assignment, it will be discuss
 
 ![get_set_context](Images/task1_get_set_context.png "get_set_context")
 <br/>
+
+<p><strong>Fiber Setup</strong><br/>
+Each fiber is givern:</p>
+<ol>
+<li>A stack allocated at runtime - 4096 bytes</li>
+<li>A properly alligned stack pointer - 16 bytes, SysV ABI</li>
+<li>128 byte red zone, as ABI requires</li>
+</ol>
+![run_fiber](Images/task1_fiber_setup.png "run_riber")
+<br/>
+
+<p><strong>Fiber Entry</strong><br/>
+A "fiber_entry" function is used as the starting point for all fibers:</p>
+<ul>
+<li>The function calls the assigned fiber function - "foo" or "goo"</li>
+<li>After execution, it returns control to "main" using ""set_context"</li>
+![fiber_entry](Images/task1_fiber_entry.png "fiber_entry")
+<br/>
+
+<h3>Step 2 - Stack Management</h3>
+<p>The stack for each fiber is managed locally within "run_fiber".</p>
+<ul>
+<li>The stack is declared as a local "char" array of size 4096, ensuring it is aligned using "alignas(16)".</li>
+<li>The stack pointer "rsp" is manually aligned.</li>
+<p>This properly ensures:</p>
+<li>16-byte alignment (required for correct execution on SysV x86-64).</li>
+<li>128-byte red zone is reserved for ABI compliance.</li>
+</ul>
+![stack_management](Images/task1_stack_management.png "stack_management")
+<br/>
+
+<h3>Step 3 - Control Flow</h3>
+<p>Each fiber:</p>
+<ul>
+<li>Runs a function, either "foo" or "goo".</li>
+<li>Switches back to main context after completion, using "set_context".</li>
+<p>In "main":</p>
+<li>The program demonstrates a context switch using a "volatile" intefer "x" to show state persistence across "set_contet".</li>
+<li>Fibers arew run sequentially, with controll returning to "main" after each completes.</li>
+</ul>
+![task1_main](Images/task1_main.png "task1_main")
+<br/>
+
+
+<h3>Step 4 - Unit Testing</h3>
+<p>Although simple, the solution includes tests through its output. The correctness is validated by running "main" and checking that:</p>
+<ul>
+<li>The context save/restore demo prints the expected output.</li>
+<li>Each fiber runs exactly once.</li>
+<li>Control always returns cleanly to "main".</li>
+</ul>
+<p>When compiled and ran, the code should produce results as such:</p>
+<ul>
+<li> First time x = 0</li>
+<li> Returned via set_context x = 1</li>
+<li> You called foo</li>
+<li> Back in main after fiber completed</li>
+<li> You called goo</li>
+<li> All fibers completed</li>
+</ul>
+<p>If this is the output it confirms:</p>
+<ul>
+<li>That the context saving/restoring works.</li>
+<li>That each fiber runs and exits cleanly.</li>
+<li>That there is no looping or crashing error.</li>
+</ul>
+![task1_test_results](Images/task1_test_results.png "task1_test_results")
+
+
+
+
