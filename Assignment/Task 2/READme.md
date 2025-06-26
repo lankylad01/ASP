@@ -69,7 +69,7 @@ A global function "get_data()" exposes this pointer to the currently executing f
 <h3>Step 4 - Testing</h3>
 <p>As with task 1, two fibers are used, "foo" and "goo".
 When ran the behaviour and output can be predicted.<br/>
-<strong>Behaviour:<strong><br/>
+<strong>Behaviour:</strong><br/>
 "foo()" accessess the ndata, prints it, "10", and increments it.<br/>
 ![foo](Images/task2_foo.png "foo")
 
