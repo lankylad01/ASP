@@ -81,7 +81,7 @@ fiber 1: 10<br/>
 fiber 2: 11<br/>
 All fibers completed<br/>
 
-<strong>Results:</strong>
+<strong>Results:</strong> <br/>
 ![results](Images/task2_results.png "results")
 
 
