@@ -52,7 +52,7 @@ fiber 2<br/>
 fiber 1 after<br/>
 All fibers completed<br/>
 <br/>
-If this is the result when compiled and run, the program is successfull:
+If this is the result when compiled and run, the program is successfull:<br/>
 ![test_results](Images/task3_test_results.png "test_results")
 
 <br/><br/>
